@@ -17,7 +17,7 @@
   <tr>
     <td>E[foo]</td>
     <td><img src="http://i.imgur.com/SAxXM.png></td>
-	</tr>
+</tr>
   <tr>
     <td>E[foo="bar"]</td>
     <td><img src="http://i.imgur.com/SAxXM.png></td>
