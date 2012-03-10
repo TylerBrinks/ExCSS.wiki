@@ -35,9 +35,6 @@
     <td><img src="http://i.imgur.com/SAxXM.png></td>
 	</tr>
   <tr>
-    
-	</tr>
-  <tr>
     <td>E[hreflang|="en"]</td>
     <td><img src="http://i.imgur.com/SAxXM.png></td>
 	</tr>
