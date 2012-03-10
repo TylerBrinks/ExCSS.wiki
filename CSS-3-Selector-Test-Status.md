@@ -7,6 +7,9 @@ CSS Level 3 Selector Unit Test Status
   </tr>
   <tr>
     <td>test</td>
-    <td>Pass</td>
+    <td>![Passed](http://i.imgur.com/SAxXM.png)</td>
   </tr>
 </table>
+
+*Passed* ![Passed](http://i.imgur.com/SAxXM.png)
+*Failed* ![failed](http://i.imgur.com/zebvb.png)
